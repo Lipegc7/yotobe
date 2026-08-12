@@ -1,0 +1,62 @@
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logotipoIcone {
+    color: blue;
+    font-size: 25px;
+}
+
+.logotipo {
+    display: flex;
+    align-items: center;
+}
+
+.cabecalhoInicio {
+    display: flex;
+    gap: 12px;
+}
+
+.logotipoPais {
+    font-size: 10px;
+    opacity: 35%;
+}
+
+.search {
+    display: flex;
+}
+
+.searchInput {
+    border: solid lightgray;
+    outline: none;
+    height: 25px;
+    width: 300px;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.searchButton {
+    width: 50px;
+    border-radius: 0px 10px 10px 0px;
+    border: solid lightgray;
+}
+
+.microfone {
+    height: 25px;
+    width: 25px;
+    border: none;
+    border-radius: 50%;
+}
+
+.cabecalhoMeio {
+    display: flex;
+    gap: 10px;
+}
