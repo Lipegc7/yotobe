@@ -1,6 +1,5 @@
 * {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-weight: bold;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -9,11 +8,13 @@
 .cabecalho {
     display: flex;
     justify-content: space-between;
+    zoom: 150%;
 }
 
 .logotipoIcone {
-    color: blue;
+    color: rgb(112, 1, 1);
     font-size: 25px;
+    transition: all 0.1s ease-in-out;
 }
 
 .logotipo {
@@ -36,7 +37,7 @@
 }
 
 .searchInput {
-    border: solid lightgray;
+    border: solid lightgray 1.5px;
     outline: none;
     height: 25px;
     width: 300px;
@@ -46,7 +47,7 @@
 .searchButton {
     width: 50px;
     border-radius: 0px 10px 10px 0px;
-    border: solid lightgray;
+    border: solid lightgray 1.5px;
 }
 
 .microfone {
@@ -54,9 +55,67 @@
     width: 25px;
     border: none;
     border-radius: 50%;
+    transition: all 0.1s ease-in-out;
 }
 
 .cabecalhoMeio {
     display: flex;
     gap: 10px;
+}
+
+.logotipo-video {
+    border-radius: 50%;
+    background-color: rgb(112, 1, 1);
+    border: solid black 1.5px;
+    width: 25px;
+    height: 25px;
+    transition: all 0.1s ease-in-out;
+}
+
+.logotipo-usuario {
+    border-radius: 50%;
+    background-color: rgb(112, 1, 1);
+    border: solid black 1.5px;
+    width: 25px;
+    height: 25px;
+    transition: all 0.1s ease-in-out;
+}
+
+.logotipo-icone {
+    border-radius: 50%;
+    background-color: rgb(112, 1, 1);
+    border: solid black 1.5px;
+    width: 25px;
+    height: 25px;
+    transition: all 0.1s ease-in-out;
+}
+
+.logotipoTexto {
+    font-weight: bold;
+    transition: all 0.1s ease-in-out;
+}
+
+.logotipoTexto:hover {
+    color: rgb(112, 1, 1);
+    font-size: large;
+}
+
+.logotipo-video:hover {
+    background-color: black;
+    color: white;
+}
+.logotipo-icone:hover {
+    background-color: black;
+    color: white;
+}
+.logotipo-usuario:hover {
+    background-color: black;
+    color: white;
+}
+.logotipoIcone:hover {
+    color: black;
+}
+
+.microfone:hover {
+    color: rgb(112, 1, 1);
 }
