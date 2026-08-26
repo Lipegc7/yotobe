@@ -1,19 +1,30 @@
 * {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-weight: bold;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+body {
+    font-size: 0.9375rem;
+    /* 15px */
+}
+
 .cabecalho {
     display: flex;
     justify-content: space-between;
+    zoom: 150%;
+    padding: 0.5rem 1rem;
+    border-bottom: 1px solid gray;
+    height: 10vh;
+    align-items: center;
 }
 
 .logotipoIcone {
-    color: blue;
-    font-size: 25px;
+    color: rgb(112, 1, 1);
+    font-size: 1.5625rem;
+    /* 25px */
+    transition: all 0.1s ease-in-out;
 }
 
 .logotipo {
@@ -23,11 +34,13 @@
 
 .cabecalhoInicio {
     display: flex;
-    gap: 12px;
+    gap: 0.75rem;
+    /* 12px */
 }
 
 .logotipoPais {
-    font-size: 10px;
+    font-size: 0.625rem;
+    /* 10px */
     opacity: 35%;
 }
 
@@ -36,27 +49,144 @@
 }
 
 .searchInput {
-    border: solid lightgray;
+    border: solid lightgray 0.09375rem;
+    /* 1.5px */
     outline: none;
-    height: 25px;
-    width: 300px;
-    border-radius: 10px 0px 0px 10px;
+    height: 1.5625rem;
+    /* 25px */
+    width: 18.75rem;
+    /* 300px */
+    border-radius: 0.625rem 0rem 0rem 0.625rem;
+    /* 10px */
 }
 
 .searchButton {
-    width: 50px;
-    border-radius: 0px 10px 10px 0px;
-    border: solid lightgray;
+    width: 3.125rem;
+    /* 50px */
+    border-radius: 0rem 0.625rem 0.625rem 0rem;
+    /* 10px */
+    border: solid lightgray 0.09375rem;
+    /* 1.5px */
 }
 
 .microfone {
-    height: 25px;
-    width: 25px;
+    height: 1.5625rem;
+    /* 25px */
+    width: 1.5625rem;
+    /* 25px */
     border: none;
     border-radius: 50%;
+    transition: all 0.1s ease-in-out;
 }
 
 .cabecalhoMeio {
     display: flex;
-    gap: 10px;
+    gap: 0.625rem;
+    /* 10px */
+}
+
+.logotipo-video {
+    border-radius: 50%;
+    background-color: rgb(112, 1, 1);
+    border: solid black 0.09375rem;
+    /* 1.5px */
+    width: 1.5625rem;
+    /* 25px */
+    height: 1.5625rem;
+    /* 25px */
+    transition: all 0.1s ease-in-out;
+}
+
+.logotipo-usuario {
+    border-radius: 50%;
+    background-color: rgb(112, 1, 1);
+    border: solid black 0.09375rem;
+    /* 1.5px */
+    width: 1.5625rem;
+    /* 25px */
+    height: 1.5625rem;
+    /* 25px */
+    transition: all 0.1s ease-in-out;
+}
+
+.logotipo-icone {
+    border-radius: 50%;
+    background-color: rgb(112, 1, 1);
+    border: solid black 0.09375rem;
+    /* 1.5px */
+    width: 1.5625rem;
+    /* 25px */
+    height: 1.5625rem;
+    /* 25px */
+    transition: all 0.1s ease-in-out;
+}
+
+.logotipoTexto {
+    font-weight: bold;
+    transition: all 0.1s ease-in-out;
+}
+
+.logotipoTexto:hover {
+    color: rgb(112, 1, 1);
+    font-size: large;
+}
+
+.logotipo-video:hover {
+    background-color: black;
+    color: white;
+}
+
+.logotipo-icone:hover {
+    background-color: black;
+    color: white;
+}
+
+.logotipo-usuario:hover {
+    background-color: black;
+    color: white;
+}
+
+.logotipoIcone:hover {
+    color: black;
+}
+
+.microfone:hover {
+    color: rgb(112, 1, 1);
+}
+
+.cabecalhoFim {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+
+/*CSS DO MAIn*/
+
+.principal {
+    background-color: red;
+    height: 90vh;
+    display: flex;
+}
+
+.principal-sidebar {
+    background-color: aqua;
+    width: 15vw;
+    overflow-y: auto;
+}
+
+.principal-video {
+    background-color: yellow;
+    width: 65vw;
+}
+
+.principal-recomendados {
+    background-color: lime;
+    width: 20vw;
+}
+
+.sidebar-inicio,
+.sidebar-meio,
+.sidebar-final {
+    display: flex;
+    flex-direction: column;
 }
