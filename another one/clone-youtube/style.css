@@ -1,0 +1,117 @@
+* {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid gray;
+    height: 10vh;
+    background-color: yellow;
+}
+
+.cabecalho-inicio {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logotipo {
+    display: flex;
+    align-items: center;
+}
+
+.logotipo-nome {
+    font-weight: bold;
+}
+
+.logotipo-icone {
+    color: red;
+}
+
+.logotipo-pais {
+    font-size: 0.5rem;
+    color: rgb(67, 67, 67);
+}
+
+.cabecalho-centro {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.search {
+    display: flex;
+}
+
+.search-input {
+    outline: none;
+    height: 2rem;
+    width: 20rem;
+    border: 1px solid gray;
+    border-radius: 1rem 0 0 1rem;
+    padding: 0 1rem;
+}
+
+.search-button {
+    width: 4rem;
+    height: 2rem;
+    border: 1px solid gray;
+    border-radius: 0 1rem 1rem 0;
+}
+
+.microphone {
+    height: 2rem;
+    width: 2rem;
+    border: 1px solid gray;
+    border-radius: 50%;
+}
+
+.cabecalho-final {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logotipo-video {
+    border-radius: 50%;
+    background-color: white;
+    width: 2rem;
+    height: 2rem;
+}
+
+.logotipo-video:hover {
+    background-color: rgb(67, 67, 67);
+    color: white;
+}   
+
+/* CSS DO MAIN */
+
+.principal {
+    background-color: red;
+    height: 90vh;
+
+    display: flex;
+}
+
+.principal-sidebar {
+    background-color: green;
+    width: 20vw;
+}
+
+.principal-video {
+    background-color: blue;
+    width: 65vw;
+}
+
+.principal-recomendados {
+    background-color: pink;
+    width: 25vw;
+}
